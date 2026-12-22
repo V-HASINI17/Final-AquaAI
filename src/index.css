@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-navy-900: #0A2B4B;
+  --color-navy-800: #0E3A63;
+  --color-navy-700: #164F82;
+  --color-navy-50: #EEF4FA;
+  --color-aqua-green: #1B6B4A;
+  --color-aqua-green-hover: #145339;
+  --color-aqua-green-soft: #EDF6F1;
+  --color-canvas: #F7F9FB;
+  --color-line: #D8E0E8;
+  --color-ink: #14212E;
+  --color-ink-muted: #4A5A6A;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  font-size: 16px;
+  font-family: "Public Sans", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: #F7F9FB;
+  color: #14212E;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+html[lang="te"] body {
+  font-family: "Noto Sans Telugu", "Public Sans", system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Focus accessibility for keyboard & assistive navigation */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #0E3A63;
+  outline-offset: 2px;
+}
+
+/* Print stylesheet for farmer PDF report download */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+  .print-card {
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}
+
+/* Gentle reduced-motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

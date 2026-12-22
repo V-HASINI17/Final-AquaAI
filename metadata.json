@@ -1,0 +1,6 @@
+{
+  "name": "AquaFarm AI",
+  "description": "Bilingual Telugu and English aquaculture decision-support portal for fish and shrimp farmers across Andhra Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
